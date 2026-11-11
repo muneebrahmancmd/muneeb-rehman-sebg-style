@@ -1,0 +1,11 @@
+# dependencies and build output (reinstall with `npm ci`, rebuild with `npm run build`)
+node_modules/
+dist/
+
+# generated package of design-repo/ (regenerate with zip; never commit it next to the live folder)
+design-repo.zip
+
+# OS / tooling junk
+.DS_Store
+__pycache__/
+*.pyc

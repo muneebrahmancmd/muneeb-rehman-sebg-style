@@ -1,0 +1,9 @@
+/* The original compiled stylesheet (Tailwind v4 output) is linked verbatim from
+   index.html (/_astro/index.AmbHUgQm.css + /scoped.css) — it is the source of truth
+   for every token, size and keyframe. Tailwind v3 here is only for clone-side helpers,
+   with preflight disabled so it can't fight the original reset. */
+@tailwind components;
+@tailwind utilities;
+
+/* React mounts into #root; keep it out of layout so body > main semantics hold. */
+#root { display: contents; }
